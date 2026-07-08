@@ -1,0 +1,6 @@
+﻿-proje blank solition (ApiProjeKampi) açıldı ve içinde asp.net core web api  (ApiProjeKampi.WebApi) eklendi
+-entity classları (tablolar için) eklendi
+-Manage Nuget Packages... ile browse ile    Microsoft.EntityFrameworkCore paketini 8.0.0 versiyonunu yükledik çünkü proje NETCoreApp,Version=v8.0 olduğu için yükledik 
+Microsoft.EntityFrameworkCore.Design  8.0.0 versiyonunu yükledik
+Microsoft.EntityFrameworkCore.SqlServer  8.0.0 versiyonunu yükledik
+Microsoft.EntityFrameworkCore.Tools    8.0.0 versiyonunu yükledik
